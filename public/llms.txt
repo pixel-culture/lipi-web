@@ -1,5 +1,7 @@
 # Lipi by Pixel Culture
 
+Canonical page: https://pixelculture.in/buddies/lipi
+
 > One design, every script. Offline-first, MIT-licensed localisation toolkit for Indian languages in Figma and codebases.
 
 ## Products

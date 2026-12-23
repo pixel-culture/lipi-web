@@ -37,10 +37,10 @@ export function HudNav({
           className="lipi-btn inline-flex h-10 items-center gap-2 rounded-full border-2 border-ink bg-ink px-3.5 text-sm font-semibold text-cream"
         >
           <img
-            src={`${import.meta.env.BASE_URL}icons/icon-128.png`}
+            src="https://pixelculture.in/buddies/lipi/icons/icon-128.png"
             width={20}
             height={20}
-            alt=""
+            alt="Lipi logo"
             aria-hidden="true"
             className="h-5 w-5 rounded border border-cream/30"
           />
