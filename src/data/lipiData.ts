@@ -666,12 +666,14 @@ export const KEPT_LOANWORDS = [
   'cashback',
 ];
 
-// Real phrasebook counts from skills/lipi/references/data/lipi-data.json
+// Real phrasebook counts from pixel-culture/lipi-figma (src/lib/phrasebook.ts);
+// pixel-culture/lipi-skill (lipi-data.json) currently holds the 614-entry snapshot.
 export const PHRASEBOOK_STATS = {
-  total: 614,
+  total: 1028,
+  skillSynced: 614,
   categories: 21,
-  standard: 308,
-  good: 262,
+  standard: 702,
+  good: 282,
   needsReview: 44,
   deepPacks: 7,
   plannedPacks: 15,

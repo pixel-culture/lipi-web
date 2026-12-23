@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowUpRight, MagnifyingGlass, X } from '@phosphor-icons/react';
-import { LIPI_LINKS, type DeepLanguage } from '../data/lipiData';
+import { LIPI_LINKS, PHRASEBOOK_STATS, type DeepLanguage } from '../data/lipiData';
 import { playKeyClick } from '../lib/synthSfx';
 
 interface PhrasebookPayload {
@@ -81,7 +81,7 @@ export function PhrasebookExplorer({ activeLang }: PhrasebookExplorerProps) {
             Search the phrasebook in {activeLang.name}
           </h4>
           <p className="mt-1 text-sm text-cream/75">
-            All 614 entries loaded offline from the repository dataset.
+            All {PHRASEBOOK_STATS.total.toLocaleString('en-IN')} entries loaded offline from the Lipi for Figma phrasebook.
           </p>
         </div>
 
@@ -114,7 +114,7 @@ export function PhrasebookExplorer({ activeLang }: PhrasebookExplorerProps) {
           <input
             id="phrasebook-search"
             type="search"
-            aria-label="Search 614 offline Lipi phrases"
+            aria-label={`Search ${PHRASEBOOK_STATS.total.toLocaleString('en-IN')} offline Lipi phrases`}
             autoComplete="off"
             value={query}
             onFocus={loadData}
@@ -166,7 +166,7 @@ export function PhrasebookExplorer({ activeLang }: PhrasebookExplorerProps) {
           aria-busy="true"
           className="border-y border-cream/15 py-4 text-sm text-cream/65"
         >
-          Loading 614 entries…
+          Loading {PHRASEBOOK_STATS.total.toLocaleString('en-IN')} entries…
         </div>
       ) : shown.length === 0 ? (
         <div
@@ -229,7 +229,7 @@ export function PhrasebookExplorer({ activeLang }: PhrasebookExplorerProps) {
             })}
           </div>
           <p aria-live="polite" className="text-xs text-cream/65 tabular-nums">
-            Showing {shown.length} of {matches.length} matching entries ({data.rows.length} total).
+            Showing {shown.length} of {matches.length.toLocaleString('en-IN')} matching entries ({data.rows.length.toLocaleString('en-IN')} total).
           </p>
         </>
       )}

@@ -32,7 +32,7 @@ export function FigmaMiniLab() {
           <div className="grid grid-cols-3 gap-2" role="tablist" aria-label="Lipi Figma plugin tabs">
             {[
               { id: 'map' as const, label: 'MAP', count: '10' },
-              { id: 'lib' as const, label: 'LIB', count: '614' },
+              { id: 'lib' as const, label: 'LIB', count: '1,028' },
               { id: 'log' as const, label: 'LOG', count: '44' },
             ].map((item) => {
               const active = tab === item.id;

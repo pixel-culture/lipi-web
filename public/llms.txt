@@ -8,7 +8,7 @@
 - [Lipi Website Repository](https://github.com/pixel-culture/lipi-web): Source for this landing page.
 
 ## Phrasebook & Language Coverage
-- Dataset: 614 offline phrasebook entries across 21 categories (308 standard, 262 good, 44 flagged needs native review). No AI translation claim; optional user-key AI is roadmap only.
+- Dataset: 1,028 offline phrasebook entries across 21 categories in Lipi for Figma (702 standard, 282 good, 44 flagged needs native review); 614 are currently synced to Lipi Skill. No AI translation claim; optional user-key AI is roadmap only.
 - 7 deep packs live today: Hindi, Malayalam, Tamil, Telugu, Kannada, Bengali, Marathi.
 - 15 scheduled Indian languages planned and open for contributors: Assamese, Bodo, Dogri, Gujarati, Kashmiri (RTL), Konkani, Maithili, Manipuri, Nepali, Odia, Punjabi, Sanskrit, Santali, Sindhi (RTL), Urdu (RTL).
 - Regional localisation rules cover Indian lakh/crore rupee grouping, day-first dates (24/12/2026), +91 mobile numbers, UPI IDs, and valid 6-digit PINs (starting 1-9).

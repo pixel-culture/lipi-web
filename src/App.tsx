@@ -485,7 +485,9 @@ export default function App() {
 
           <div className="mx-auto mt-8 flex w-full max-w-[1400px] flex-wrap items-center justify-between gap-2 border-t-2 border-ink pt-3 font-mono text-xs font-semibold text-ink">
             <span>MIT open source, offline first</span>
-            <span className="tabular-nums">614 offline phrases, 7 deep packs, 22 scheduled</span>
+            <span className="tabular-nums">
+              {PHRASEBOOK_STATS.total.toLocaleString('en-IN')} offline phrases, 7 deep packs, 22 scheduled
+            </span>
           </div>
         </section>
 
@@ -759,7 +761,7 @@ export default function App() {
                     Active pack: {activeLang.states}
                   </span>
                   <span style={{ color: activeLang.textOnColor }} className="font-mono tabular-nums">
-                    {PHRASEBOOK_STATS.total} phrases, 14 names, 6 cities, valid PINs
+                    {PHRASEBOOK_STATS.total.toLocaleString('en-IN')} phrases, 14 names, 6 cities, valid PINs
                   </span>
                 </div>
               }
@@ -1055,19 +1057,19 @@ export default function App() {
               >
                 Built on a phrasebook, <span className="text-lime">not AI claims</span>
               </h3>
-              <p className="mt-3 max-w-[72ch] text-base text-cream/85">
-                Offline phrasebook of {PHRASEBOOK_STATS.total} entries across {PHRASEBOOK_STATS.categories} categories. No AI translation claim; optional{' '}
+              <p className="mt-3 max-w-[74ch] text-base text-cream/85">
+                Offline phrasebook of {PHRASEBOOK_STATS.total.toLocaleString('en-IN')} entries across {PHRASEBOOK_STATS.categories} categories in Lipi for Figma ({PHRASEBOOK_STATS.skillSynced} synced to Lipi Skill). No AI translation claim; optional{' '}
                 <span className="whitespace-nowrap">user-key</span> AI is roadmap only.
               </p>
             </div>
 
-            {/* Asymmetric confidence breakdown: 614 leads, tiers sit quieter alongside */}
+            {/* Asymmetric confidence breakdown: 1,028 leads, tiers sit quieter alongside */}
             <div className="grid grid-cols-1 items-end gap-8 md:grid-cols-[0.9fr_1.1fr]">
               <div>
                 <p className="font-display text-7xl text-cream tabular-nums sm:text-8xl">
-                  {PHRASEBOOK_STATS.total}
+                  {PHRASEBOOK_STATS.total.toLocaleString('en-IN')}
                 </p>
-                <p className="mt-1 font-mono text-xs font-semibold text-cream/70">
+                <p className="mt-2.5 font-mono text-xs font-semibold text-cream/70">
                   Total entries across {PHRASEBOOK_STATS.categories} categories
                 </p>
               </div>

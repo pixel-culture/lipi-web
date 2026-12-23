@@ -286,7 +286,7 @@ export function HowItWorksStage({ onJumpToLab }: HowItWorksStageProps) {
 
                 <div className="flex items-center justify-between gap-2 rounded-xl border-2 border-ink bg-lime/40 px-3.5 py-2.5">
                   <span className="font-mono text-xs font-semibold text-ink">
-                    614 offline phrases, 0 network requests
+                    1,028 offline phrases, 0 network requests
                   </span>
                   <Check size={16} weight="bold" className="text-ink" aria-hidden="true" />
                 </div>
