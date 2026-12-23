@@ -1375,7 +1375,7 @@ export default function App() {
         <div className="mx-auto flex max-w-[1400px] flex-col gap-6 px-4 py-10 sm:px-8 lg:flex-row lg:items-center lg:justify-between lg:px-12">
           <div className="flex items-center gap-3">
             <img
-              src="/icons/icon-128.png"
+              src={`${import.meta.env.BASE_URL}icons/icon-128.png`}
               width={40}
               height={40}
               alt="Lipi icon"
