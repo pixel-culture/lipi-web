@@ -4,7 +4,7 @@ Marketing website for **Lipi by Pixel Culture** (*One design, every script.*).
 
 Built from the Lipi brand kit with live phrasebook, regional identity, sample audit output, and scheduled-language data grounded directly in:
 - https://github.com/pixel-culture/lipi-figma
-- https://github.com/pixel-culture/lipi-skill
+- https://github.com/not-krishna/lipi-skill
 
 ## Stack
 - Vite 8 + React 19 + TypeScript (strict)
@@ -41,7 +41,7 @@ pnpm preview
 - Social preview (`public/og-image.png`, 1200x630) generated directly from the finished hero
 - Strict palette: Violet `#4B1FA6`, Acid lime `#C5FF45`, Warm cream `#FFF1D0`, Ink `#17152A`, Marigold `#FF8A00`, plus the 7 language colours
 - Zero em dashes or en dashes anywhere in copy
-- Honest claims only: 1,028 offline phrasebook entries in Lipi for Figma across 21 categories (702 standard, 282 good, 44 needs native review; 614 currently synced to Lipi Skill), zero network access, no AI translation claim
+- Honest claims only: 1,028 offline phrasebook entries in Lipi for Figma across 21 categories (702 standard, 282 good, 44 needs native review; 1,028 currently synced to Lipi Skill), zero network access, no AI translation claim
 
 ## License
-MIT License. Built for [Pixel Culture](https://github.com/pixel-culture). Site by [devag7](https://github.com/devag7).
+MIT License. Built for [Pixel Culture](https://github.com/pixel-culture). Site by [not-krishna](https://github.com/not-krishna).

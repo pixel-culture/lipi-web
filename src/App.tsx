@@ -1393,12 +1393,12 @@ export default function App() {
                 <span className="text-cream/65">
                   Site by{' '}
                   <a
-                    href="https://github.com/devag7"
+                    href="https://github.com/not-krishna"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream"
                   >
-                    devag7
+                    not-krishna
                   </a>
                   .
                 </span>
@@ -1438,12 +1438,6 @@ export default function App() {
               className="text-cream underline decoration-cream/40 underline-offset-4 hover:text-lime hover:decoration-lime"
             >
               Figma Launch File
-            </a>
-            <a
-              href={LIPI_LINKS.supportEmail}
-              className="text-lime underline decoration-lime/60 underline-offset-4 hover:text-cream"
-            >
-              {LIPI_LINKS.supportAddress}
             </a>
           </div>
         </div>

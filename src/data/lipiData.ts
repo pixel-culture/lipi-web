@@ -54,7 +54,7 @@ export interface DeepLanguage {
 }
 
 // All strings, names, addresses, PINs, longStrings, and confidence counts sourced
-// directly from pixel-culture/lipi-skill (skills/lipi/references/data/lipi-data.json)
+// directly from not-krishna/lipi-skill (skills/lipi/references/data/lipi-data.json)
 // and the Lipi website kit.
 export const DEEP_LANGUAGES: DeepLanguage[] = [
   {
@@ -667,10 +667,10 @@ export const KEPT_LOANWORDS = [
 ];
 
 // Real phrasebook counts from pixel-culture/lipi-figma (src/lib/phrasebook.ts);
-// pixel-culture/lipi-skill (lipi-data.json) currently holds the 614-entry snapshot.
+// not-krishna/lipi-skill (lipi-data.json) currently holds the 1,028-entry synced set.
 export const PHRASEBOOK_STATS = {
   total: 1028,
-  skillSynced: 614,
+  skillSynced: 1028,
   categories: 21,
   standard: 702,
   good: 282,
@@ -684,15 +684,13 @@ export const LIPI_LINKS = {
   org: 'https://github.com/pixel-culture',
   figmaRepo: 'https://github.com/pixel-culture/lipi-figma',
   figmaContributing: 'https://github.com/pixel-culture/lipi-figma/blob/main/CONTRIBUTING.md',
-  skillRepo: 'https://github.com/pixel-culture/lipi-skill',
-  skillContributing: 'https://github.com/pixel-culture/lipi-skill/blob/main/CONTRIBUTING.md',
-  goodFirstIssues: 'https://github.com/pixel-culture/lipi-skill/labels/good%20first%20issue',
-  nativeReviewIssues: 'https://github.com/pixel-culture/lipi-skill/labels/native-review',
-  languagePackIssues: 'https://github.com/pixel-culture/lipi-skill/labels/language-pack',
-  newIssue: 'https://github.com/pixel-culture/lipi-skill/issues/new/choose',
+  skillRepo: 'https://github.com/not-krishna/lipi-skill',
+  skillContributing: 'https://github.com/not-krishna/lipi-skill/blob/main/CONTRIBUTING.md',
+  goodFirstIssues: 'https://github.com/not-krishna/lipi-skill/labels/good%20first%20issue',
+  nativeReviewIssues: 'https://github.com/not-krishna/lipi-skill/labels/native-review',
+  languagePackIssues: 'https://github.com/not-krishna/lipi-skill/labels/language-pack',
+  newIssue: 'https://github.com/not-krishna/lipi-skill/issues/new/choose',
   figmaCreatives: 'https://www.figma.com/design/xEgicn6oSDdJfw6g1G76Lm',
-  supportEmail: 'mailto:to.nandhukrishna@gmail.com',
-  supportAddress: 'to.nandhukrishna@gmail.com',
 };
 
 export function isDeepLangCode(value: string | null): value is DeepLangCode {

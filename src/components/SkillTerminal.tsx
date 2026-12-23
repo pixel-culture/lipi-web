@@ -79,7 +79,7 @@ export function SkillTerminal() {
                   translate="no"
                   className="min-w-0 flex-1 overflow-x-auto font-mono text-sm font-bold text-lime"
                 >
-                  npx skills add pixel-culture/lipi-skill
+                  npx skills add not-krishna/lipi-skill
                 </code>
                 <CopyButton
                   targetId="cmd-install"
