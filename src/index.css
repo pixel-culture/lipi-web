@@ -1,0 +1,326 @@
+@import "tailwindcss";
+
+@theme {
+  --color-violet: #4B1FA6;
+  --color-lime: #C5FF45;
+  --color-cream: #FFF1D0;
+  --color-ink: #17152A;
+  --color-marigold: #FF8A00;
+
+  --color-mascot-green: #5BAF4A;
+  --color-mascot-dark: #2F6B3D;
+  --color-mascot-cream: #FFF4D9;
+  --color-mascot-orange: #FF8A00;
+  --color-mascot-gold: #F6C13D;
+  --color-mascot-kumkum: #B31217;
+
+  --color-lang-hi: #E8910C;
+  --color-lang-ml: #2E7D4F;
+  --color-lang-ta: #C73E2C;
+  --color-lang-te: #0E7C7B;
+  --color-lang-kn: #C9A227;
+  --color-lang-bn: #7B5EA7;
+  --color-lang-mr: #E86A17;
+
+  --font-display: "Anton", Impact, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+
+  --violet: #4B1FA6;
+  --lime: #C5FF45;
+  --cream: #FFF1D0;
+  --ink: #17152A;
+  --marigold: #FF8A00;
+}
+
+html {
+  background-color: var(--ink);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  scroll-padding-top: 76px;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+@media (pointer: fine) {
+  html {
+    overscroll-behavior-y: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  overflow-x: clip;
+  font-size: 16px;
+  line-height: 1.5;
+  background-color: var(--lime);
+}
+
+a,
+button {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Display typography */
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.005em;
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+/* Regional script font families */
+.script-hi,
+.script-mr {
+  font-family: "Anek Devanagari", "DM Sans", sans-serif;
+}
+
+.script-ml {
+  font-family: "Noto Sans Malayalam", "DM Sans", sans-serif;
+}
+
+.script-ta {
+  font-family: "Noto Sans Tamil", "DM Sans", sans-serif;
+}
+
+.script-te {
+  font-family: "Noto Sans Telugu", "DM Sans", sans-serif;
+}
+
+.script-kn {
+  font-family: "Noto Sans Kannada", "DM Sans", sans-serif;
+}
+
+.script-bn {
+  font-family: "Noto Sans Bengali", "DM Sans", sans-serif;
+}
+
+.script-gu {
+  font-family: "Noto Sans Gujarati", "DM Sans", sans-serif;
+}
+
+.script-pa {
+  font-family: "Noto Sans Gurmukhi", "DM Sans", sans-serif;
+}
+
+.script-or {
+  font-family: "Noto Sans Oriya", "DM Sans", sans-serif;
+}
+
+.script-ar {
+  font-family: "Noto Sans Arabic", "DM Sans", sans-serif;
+  letter-spacing: 0;
+}
+
+.script-olck {
+  font-family: "Noto Sans Ol Chiki", "DM Sans", sans-serif;
+}
+
+/* Solid hardware offset shadows (no blur, no gradients) */
+.shadow-console {
+  box-shadow: 12px 12px 0 var(--ink);
+}
+
+.shadow-console-sm {
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.shadow-console-lime {
+  box-shadow: 12px 12px 0 var(--lime);
+}
+
+@media (max-width: 639px) {
+  .shadow-console {
+    box-shadow: 6px 6px 0 var(--ink);
+  }
+  .shadow-console-lime {
+    box-shadow: 6px 6px 0 var(--lime);
+  }
+}
+
+/* Tactile physical keycap press */
+.lipi-keycap {
+  box-shadow: 0 5px 0 var(--ink);
+  transition:
+    transform 130ms var(--ease-out),
+    box-shadow 130ms var(--ease-out),
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+.lipi-keycap[data-active="true"] {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 var(--ink);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .lipi-keycap:not([data-active="true"]):hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 0 var(--ink);
+  }
+}
+
+.lipi-keycap:active {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 var(--ink);
+}
+
+/* Tactile console button */
+.lipi-btn {
+  box-shadow: 0 4px 0 var(--ink);
+  transition:
+    transform 120ms var(--ease-out),
+    box-shadow 120ms var(--ease-out),
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+.lipi-btn-lime-shadow {
+  box-shadow: 0 4px 0 var(--lime);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .lipi-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 5px 0 var(--ink);
+  }
+  .lipi-btn-lime-shadow:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 5px 0 var(--lime);
+  }
+}
+
+.lipi-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--ink);
+}
+
+.lipi-btn-lime-shadow:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--lime);
+}
+
+/* High-contrast focus outlines per surface */
+.focus-on-light :is(a, button, summary, [tabindex], input[type="range"]):focus-visible,
+.focus-ring-ink:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.focus-on-dark :is(a, button, summary, [tabindex], input[type="range"]):focus-visible,
+.focus-ring-lime:focus-visible {
+  outline: 3px solid var(--lime);
+  outline-offset: 3px;
+}
+
+/* Focus ring around wipe container when keyboard moves slider */
+.wipe-input:focus-visible {
+  opacity: 0;
+}
+
+div:has(> .wipe-input:focus-visible) {
+  outline: 4px solid var(--ink);
+  outline-offset: 4px;
+}
+
+/* Console shell color transition */
+.console-body {
+  transition: background-color 240ms var(--ease-out);
+}
+
+/* Layer hints ONLY on actively animated elements */
+.hud-progress {
+  transform-origin: left center;
+  will-change: transform;
+}
+
+.gsap-mascot {
+  will-change: transform;
+}
+
+/* Seamless kinetic script ribbon (compositor-only, paused on hover or reduced motion) */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ribbon-track {
+    animation: lipi-ribbon-scroll 38s linear infinite;
+  }
+
+  .ribbon-track[data-paused="true"] {
+    animation-play-state: paused;
+  }
+
+  .no-scrollbar:hover .ribbon-track {
+    animation-play-state: paused;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ribbon-clone {
+    display: none;
+  }
+  .screen-swap-reduced {
+    animation: lipi-screen-fade 160ms ease both;
+  }
+}
+
+@keyframes lipi-ribbon-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-100%, 0, 0);
+  }
+}
+
+@keyframes lipi-screen-fade {
+  from {
+    opacity: 0.55;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Copy confirmation bubble (stays in accessibility tree via opacity) */
+.copy-tip {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(4px) scale(0.96);
+  transition:
+    opacity 150ms var(--ease-out),
+    transform 150ms var(--ease-out);
+}
+
+.copy-trigger[data-copied] + .copy-tip,
+.copy-trigger[data-failed] + .copy-tip {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .copy-tip {
+    transform: none;
+  }
+}

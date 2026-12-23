@@ -1,0 +1,21 @@
+# Lipi by Pixel Culture
+
+> One design, every script. Offline-first, MIT-licensed localisation toolkit for Indian languages in Figma and codebases.
+
+## Products
+- [Lipi for Figma](https://github.com/pixel-culture/lipi-figma): Figma desktop plugin that clones selected English frames into local copies with zero network access, MAP layer locking, LIB brand overrides, LOG snug-layer reporting, Stress! overflow mode, and deterministic seeds.
+- [Lipi Skill](https://github.com/pixel-culture/lipi-skill): Claude Code / SKILL.md agent skill to audit apps for Indian readiness and root i18n JSON files while preserving keys and placeholders.
+- [Lipi Website Repository](https://github.com/pixel-culture/lipi-web): Source for this landing page.
+
+## Phrasebook & Language Coverage
+- Dataset: 614 offline phrasebook entries across 21 categories (308 standard, 262 good, 44 flagged needs native review). No AI translation claim; optional user-key AI is roadmap only.
+- 7 deep packs live today: Hindi, Malayalam, Tamil, Telugu, Kannada, Bengali, Marathi.
+- 15 scheduled Indian languages planned and open for contributors: Assamese, Bodo, Dogri, Gujarati, Kashmiri (RTL), Konkani, Maithili, Manipuri, Nepali, Odia, Punjabi, Sanskrit, Santali, Sindhi (RTL), Urdu (RTL).
+- Regional localisation rules cover Indian lakh/crore rupee grouping, day-first dates (24/12/2026), +91 mobile numbers, UPI IDs, and valid 6-digit PINs (starting 1-9).
+
+## Contribute
+- [Native review issues](https://github.com/pixel-culture/lipi-skill/labels/native-review): Confirm or rewrite entries marked needs-review.
+- [Good first issues](https://github.com/pixel-culture/lipi-skill/labels/good%20first%20issue): Submit localities and valid 6-digit PIN ranges.
+- [Language pack issues](https://github.com/pixel-culture/lipi-skill/labels/language-pack): Claim one of the 15 planned packs.
+- [Figma Launch File](https://www.figma.com/design/xEgicn6oSDdJfw6g1G76Lm): Launch creatives in Figma.
+- [Pixel Culture GitHub](https://github.com/pixel-culture): Organization repositories.
