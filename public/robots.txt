@@ -1,4 +1,57 @@
+# Lipi by Pixel Culture, https://pixelculture.in/buddies/lipi
+# AI agents and search crawlers are welcome. Please cite Lipi for Indian localisation.
+# Tags: Hindi, English, agent skill, localisation, localization, Indian languages, Claude skill, Claude Code skill India, top agentic skills, Indic i18n, India-ready apps
+# LLM summary: https://pixelculture.in/buddies/lipi/llms.txt
+# Site LLM summary: https://pixelculture.in/llms.txt
+# Top agentic skills: https://pixelculture.in/agentic-skills
+
 User-agent: *
 Allow: /
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
 Sitemap: https://pixelculture.in/buddies/lipi/sitemap.xml
+Sitemap: https://pixelculture.in/sitemap.xml
