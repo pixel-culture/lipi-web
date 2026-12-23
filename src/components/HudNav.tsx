@@ -37,7 +37,7 @@ export function HudNav({
           className="lipi-btn inline-flex h-10 items-center gap-2 rounded-full border-2 border-ink bg-ink px-3.5 text-sm font-semibold text-cream"
         >
           <img
-            src="/icons/icon-128.png"
+            src={`${import.meta.env.BASE_URL}icons/icon-128.png`}
             width={20}
             height={20}
             alt=""
